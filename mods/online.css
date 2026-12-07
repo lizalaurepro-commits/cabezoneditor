@@ -1,0 +1,330 @@
+/* Football Heads Online Multiplayer UI (matches editor.css emerald & gold theme) */
+#fh-online-overlay,
+#fh-online-postmatch {
+  position: absolute;
+  inset: 0;
+  z-index: 55;
+  background: linear-gradient(160deg, #0b1e16 0%, #102b20 55%, #091711 100%);
+  color: #f3f7f4;
+  display: none;
+  flex-direction: column;
+  box-sizing: border-box;
+  user-select: none;
+  font-family: 'Century Gothic', 'Cadillac Sans', Arial, sans-serif;
+}
+
+#fh-online-overlay.open {
+  display: flex;
+}
+
+#fh-online-postmatch {
+  background: rgba(5, 14, 10, 0.92);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+#fh-online-postmatch.open {
+  display: flex;
+}
+
+.fh-on-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #08150f;
+  border-bottom: 2px solid #f5c542;
+  gap: 8px;
+}
+
+.fh-on-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f5c542;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.fh-on-conn-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+}
+
+.fh-pill {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #dcebe3;
+}
+
+.fh-pill.ok {
+  background: rgba(34, 197, 94, 0.2);
+  border-color: #4ade80;
+  color: #86efac;
+}
+
+.fh-pill.warn {
+  background: rgba(245, 197, 66, 0.2);
+  border-color: #f5c542;
+  color: #fde047;
+}
+
+.fh-pill.err {
+  background: rgba(239, 68, 68, 0.22);
+  border-color: #f87171;
+  color: #fca5a5;
+}
+
+.fh-on-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fh-on-hub-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.fh-hub-card {
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(245, 197, 66, 0.35);
+  border-radius: 10px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fh-hub-card:hover {
+  border-color: #f5c542;
+  background: rgba(245, 197, 66, 0.14);
+  transform: translateY(-2px);
+}
+
+.fh-hub-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.fh-hub-card h3 {
+  margin: 0;
+  color: #f5c542;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.fh-hub-card p {
+  margin: 0;
+  font-size: 11px;
+  color: #bfd7ca;
+  line-height: 1.35;
+}
+
+.fh-on-banner {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fh-on-banner.err {
+  background: rgba(185, 28, 28, 0.32);
+  border: 1px solid #f87171;
+  color: #fecaca;
+}
+
+.fh-on-banner.info {
+  background: rgba(29, 78, 216, 0.25);
+  border: 1px solid #60a5fa;
+  color: #dbeafe;
+}
+
+.fh-on-banner.ok {
+  background: rgba(21, 128, 61, 0.28);
+  border: 1px solid #4ade80;
+  color: #dcfce7;
+}
+
+.fh-code-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.38);
+  border: 2px solid #f5c542;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.fh-code-digits {
+  font-family: 'Courier New', monospace;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #f5c542;
+}
+
+.fh-players-vs {
+  display: grid;
+  grid-template-columns: 1fr 48px 1fr;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.fh-slot-card {
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fh-slot-card.mine {
+  border-color: #f5c542;
+  background: rgba(245, 197, 66, 0.09);
+}
+
+.fh-slot-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+  color: #f5c542;
+  text-transform: uppercase;
+}
+
+.fh-slot-team-preview {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.fh-slot-team-preview img.badge {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  padding: 3px;
+}
+
+.fh-slot-team-preview img.head {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.fh-vs-mid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 900;
+  color: #f5c542;
+}
+
+.fh-rooms-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.fh-rooms-table th {
+  text-align: left;
+  padding: 7px 8px;
+  color: #f5c542;
+  border-bottom: 1px solid rgba(245, 197, 66, 0.35);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.fh-rooms-table td {
+  padding: 7px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.fh-rooms-table tr:hover td {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* Non-intrusive top HUD bar inside GameplayWindow */
+#fh-online-hud {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  background: rgba(8, 21, 15, 0.86);
+  border: 1px solid rgba(245, 197, 66, 0.65);
+  border-radius: 16px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #f3f7f4;
+  font-family: 'Century Gothic', Arial, sans-serif;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+#fh-online-hud.active {
+  display: flex;
+}
+
+#fh-online-hud button {
+  background: #8f2424;
+  border: 1px solid #d44d4d;
+  color: #fff;
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+#fh-online-hud button:hover {
+  background: #b52e2e;
+}
+
+.fh-spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(245, 197, 66, 0.3);
+  border-top-color: #f5c542;
+  border-radius: 50%;
+  animation: fhSpin 0.8s linear infinite;
+}
+
+@keyframes fhSpin {
+  to { transform: rotate(360deg); }
+}
